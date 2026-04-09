@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "120124524042",
+    "project_id": "shuttlex-70b85",
+    "storage_bucket": "shuttlex-70b85.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:120124524042:android:3e74a5c5e33721be5ec1f3",
+        "android_client_info": {
+          "package_name": "com.example.shuttlex"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCBU0-xF-2LND7Ty25c3it2D2HN30PH3V4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
